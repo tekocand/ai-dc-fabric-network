@@ -5,7 +5,7 @@ leaf-spine underlay, an EVPN/VXLAN overlay, and (next) RDMA over Converged Ether
 (RoCE) between hosts. Built to prepare for the **NVIDIA-Certified Professional:
 AI Networking (NCP-AIN)** exam and to practise current data center networking.
 
-> Status: Phase 1 (underlay) ✅ · Phase 2 (EVPN/VXLAN L2 overlay) ✅ · Phase 3 (Soft-RoCE) ⏳
+> Status: Phase 1 (underlay) ✅ · Phase 2 (EVPN/VXLAN L2 overlay) ✅ · Phase 3 (Soft-RoCE) ✅ · Phase 4 (RoCE QoS, tenant VRF) ⏳
 
 ## Environment
 
@@ -47,7 +47,7 @@ Management: each host's ens4 -> Management (Cloud0), DHCP
 |---|---|---|
 | 1 | BGP unnumbered underlay, ECMP | [docs/phase-1-2-underlay-evpn.md](docs/phase-1-2-underlay-evpn.md) |
 | 2 | EVPN/VXLAN layer 2 overlay (VNI 10) | [docs/phase-1-2-underlay-evpn.md](docs/phase-1-2-underlay-evpn.md) |
-| 3 | Soft-RoCE (rdma_rxe) RDMA tests | planned |
+| 3 | Soft-RoCE (rdma_rxe) RDMA tests | [docs/phase-3-soft-roce.md](docs/phase-3-soft-roce.md) |
 | 4 | Tenant VRF / L3 VNI, RoCE QoS (PFC/ECN) | planned |
 | 5 | Automation (Ansible/NVUE), lab-as-code | planned |
 
